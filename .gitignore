@@ -1,0 +1,13 @@
+# Virtual environment (ukurannya besar, jangan di-upload)
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File sistem & environment lokal
+.env
+.DS_Store
+Thumbs.db
